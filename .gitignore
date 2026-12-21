@@ -1,0 +1,4 @@
+node_modules/
+queue/
+dist/
+.env

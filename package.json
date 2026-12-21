@@ -1,0 +1,25 @@
+{
+  "name": "media-goons",
+  "version": "1.0.0",
+  "description": "Media Goons: 4-agent livestream clipping pipeline",
+  "scripts": {
+    "dev": "tsx src/cli.ts run",
+    "demo": "tsx src/cli.ts demo",
+    "status": "tsx src/cli.ts status",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/ws": "^8.18.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "ws": "^8.23.4"
+  },
+  "type": "module"
+}
